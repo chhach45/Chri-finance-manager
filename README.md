@@ -43,9 +43,9 @@ Make sure you have Python 3 installed on your environment.
 
 1. **Clone the repository and navigate to the project folder**:
 
-   ```bash
+   bash
 cd project
-```
+
 
 2. **Install the required dependencies**:
 
